@@ -1,0 +1,6 @@
+{
+  "name": "DevPocket",
+  "description": "Mobile-first offline PWA for staying consistent as a developer without a laptop — daily coding missions, scratchpad notes, focus timer, and XP streaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
